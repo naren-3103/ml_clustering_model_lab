@@ -1,3 +1,6 @@
+# This file lists all the Python packages required to run the Clustering Algorithm Lab application.
+# Install these dependencies using: pip install -r requirements.txt
+
 streamlit
 numpy
 pandas

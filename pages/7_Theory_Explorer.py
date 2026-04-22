@@ -1,7 +1,13 @@
+# This file implements the Theory Explorer page for the Clustering Algorithm Lab.
+# It allows users to select a clustering algorithm and view deeper theoretical explanations about how each algorithm works.
+
+# Import Streamlit for UI
 import streamlit as st
 
+# Set the page title
 st.title("Deep Theory Explorer")
 
+# Selectbox to choose which algorithm's theory to explore
 algorithm = st.selectbox(
     "Choose Algorithm",
     [
@@ -12,8 +18,9 @@ algorithm = st.selectbox(
     ]
 )
 
+# Display theory based on selected algorithm
 if algorithm == "K-Means":
-
+    # Display K-Means theory section
     st.markdown("""
     # K-Means Theory
 
@@ -28,7 +35,7 @@ if algorithm == "K-Means":
     """)
 
 elif algorithm == "DBSCAN":
-
+    # Display DBSCAN theory section
     st.markdown("""
     # DBSCAN Theory
 
@@ -40,7 +47,7 @@ elif algorithm == "DBSCAN":
     """)
 
 elif algorithm == "Hierarchical":
-
+    # Display Hierarchical theory section
     st.markdown("""
     # Hierarchical Theory
 
@@ -50,7 +57,7 @@ elif algorithm == "Hierarchical":
     """)
 
 elif algorithm == "GMM":
-
+    # Display GMM theory section
     st.markdown("""
     # GMM Theory
 
